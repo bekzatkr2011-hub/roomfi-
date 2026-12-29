@@ -1,0 +1,8 @@
+{
+  "name": "Remix ROOMIFY — AI Room Designer",
+  "description": "Интерактивный 3D-редактор интерьеров, планировщик комнат и AI-дизайнер на базе Three.js и Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
